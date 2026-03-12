@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nowoczesna strona</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- główny kontener strony -->
+<div class="content">
+
+    <!-- lewa kolumna nawigacyjna -->
+    <nav class="side_list">
+
+        <!-- logo -->
+        <div class="header">
+            <div class="logo">
+                LOGO
+            </div>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- menu -->
+
+        <div class="links">
+            <div class="menu_item">
+                <a href="#">Strona główna</a>
+            </div>
+
+            <div class="menu_item">
+                <a href="#">O nas</a>
+            </div>
+
+            <div class="menu_item">
+                <a href="#">Oferta</a>
+            </div>
+            <div class="menu_item">
+                <a href="#">Kontakt</a>
+            </div>
+        </div>
+
+
+    </nav>
+
+
+    <!-- prawa kolumna -->
+    <main class="main">
+
+        <!-- tytuł strony -->
+        <div class="title">
+            <h1>Widok responsywny</h1>
+        </div>
+
+        <!-- kontener treści (grid) -->
+        <div class="box">
+
+            <div class="text">
+                <h4>Opis</h4>
+                <p>
+                    Strona responsywna to taka witryna internetowa,
+                    której układ, grafika oraz treść automatycznie dostosowują się do rozdzielczości i
+                    rozmiaru ekranu urządzenia, na którym jest wyświetlana. Oznacza to, że niezależnie od tego,
+                    czy użytkownik korzysta z smartfona, tabletu, laptopa czy dużego monitora,
+                    strona pozostaje czytelna, funkcjonalna i wygodna w obsłudze.
+                </p>
+            </div>
+
+            <div class="text">
+                <h4>Przykład</h4>
+               <div class="images">
+                    <img class="pic" src="img/but.jpg">
+                    <img class="pic"  src="img/che.jpg">
+                    <img class="pic"  src="img/klej.jpg">
+                    <img class="pic"  src="img/jajko.jpg">
+                </div>
+            </div>
+
+            <div class="text">
+                <h4>RWD</h4>
+                RWD – z angielskiego: „Responsive Web Design” jest techniką projektowania stron WWW,
+                tak aby ich układ i wygląd automatycznie dostosowywał się do rozmiaru okna przeglądarki,
+                na której strona jest wyświetlana. Strona WWW stworzona w technice RWD jest uniwersalna,
+                co oznacza, że zarówno na komputerach jak i nośnikach mobilnych wyświetla się w ten sam sposób.
+            </div>
+
+            <!-- tabela na całą szerokość -->
+            <div class="text" style="grid-column:1 / -1;">
+                <table>
+                    <tr>
+                        <th>col1</th>
+                        <th>col2</th>
+                        <th>col3</th>
+                    </tr>
+
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>12</td>
+                        <td>13</td>
+                    </tr>
+
+                    <tr>
+                        <td>21</td>
+                        <td>22</td>
+                        <td>23</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- przyciski -->
+            <div class="button">
+                <button> Button 1</button>
+                <button> Button 2</button>
+                <button> Button 3</button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- stopka -->
+        <footer>
+            <div>Kontakt</div>
+            <div>Autor strony</div>
+            <div>2026</div>
+        </footer>
+    </main>
+
+</div>
+
+</body>
+</html>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("active");
+    }
+</script>
